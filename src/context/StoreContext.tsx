@@ -1,0 +1,28 @@
+import React, { createContext, useContext, ReactNode } from 'react';
+import { rootStore } from '../stores';
+import { usePaperTheme } from './ThemeContext';
+
+const StoreContext = createContext(rootStore);
+
+export const StoreProvider = ({ children }: { children: ReactNode }) => {
+  return <StoreContext.Provider value={rootStore}>{children}</StoreContext.Provider>;
+};
+
+export const useStore = () => {
+  const context = useContext(StoreContext);
+  if (context === undefined) {
+    throw new Error('useStore must be used within a StoreProvider');
+  }
+  return context;
+};
+
+// Theme store hook (built-in)
+export const useThemeStore = () => {
+  const { theme } = usePaperTheme();
+  return theme;
+};
+
+// Convenience hooks for individual stores
+export const useTetrisControlStoreStore = () => useStore().tetriscontrolstoreStore;
+export const useHighScoreStoreStore = () => useStore().highscorestoreStore;
+export const useSettingsStoreStore = () => useStore().settingsstoreStore;

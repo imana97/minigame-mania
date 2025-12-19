@@ -1,0 +1,47 @@
+import { MD3DarkTheme, MD3Theme } from 'react-native-paper';
+
+export const darkTheme: MD3Theme = {
+  ...MD3DarkTheme,
+  colors: {
+  "primary": "#f7ba59",
+  "onPrimary": "#381E72",
+  "primaryContainer": "#4F378B",
+  "onPrimaryContainer": "#EADDFF",
+  "secondary": "#ee8277",
+  "onSecondary": "#332D41",
+  "secondaryContainer": "#4A4458",
+  "onSecondaryContainer": "#E8DEF8",
+  "tertiary": "#EFB8C8",
+  "onTertiary": "#492532",
+  "tertiaryContainer": "#633B48",
+  "onTertiaryContainer": "#FFD8E4",
+  "error": "#F2B8B5",
+  "onError": "#601410",
+  "errorContainer": "#8C1D18",
+  "onErrorContainer": "#F9DEDC",
+  "background": "#1C1B1F",
+  "onBackground": "#E6E1E5",
+  "surface": "#1C1B1F",
+  "onSurface": "#E6E1E5",
+  "surfaceVariant": "#49454F",
+  "onSurfaceVariant": "#CAC4D0",
+  "outline": "#938F99",
+  "outlineVariant": "#49454F",
+  "shadow": "#000000",
+  "scrim": "#000000",
+  "inverseSurface": "#E6E1E5",
+  "inverseOnSurface": "#313033",
+  "inversePrimary": "#f39c12",
+  "elevation": {
+    "level0": "transparent",
+    "level1": "#26222A",
+    "level2": "#2B2930",
+    "level3": "#322F37",
+    "level4": "#34303D",
+    "level5": "#383540"
+  },
+  "surfaceDisabled": "#E6E1E51F",
+  "onSurfaceDisabled": "#E6E1E561",
+  "backdrop": "#00000040"
+},
+};
